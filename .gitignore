@@ -1,4 +1,5 @@
 .pio/
+.venv/
 .vscode/
 output/
 __pycache__/
